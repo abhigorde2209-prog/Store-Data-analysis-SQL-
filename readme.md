@@ -8,7 +8,7 @@ Project Overview
 
 This project analyzes Superstore sales data using PostgreSQL to uncover insights at the Product, Customer, Order, and Return levels.
 
-The objective is to understand sales performance, profitability, customer behavior, and return patterns to support data-driven business decisions.
+The objective is to understand sales performance, profitability, customer behavior, and return patterns to support data-driven business decisions with the anlaysis done.
 
 
 
@@ -228,3 +228,4 @@ Key Business Value
 * Supports customer retention strategies
 * Reduces return-related losses
 * Provides a structured SQL analytics framework
+
